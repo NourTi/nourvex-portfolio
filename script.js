@@ -36,6 +36,37 @@
     if (event.key === 'Escape') closeMenu();
   });
 
+  const skillTabs = document.querySelectorAll('[data-skill-filter]');
+  skillTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const filter = tab.dataset.skillFilter;
+      skillTabs.forEach((item) => {
+        const active = item === tab;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-selected', String(active));
+      });
+      document.querySelectorAll('.skill-card').forEach((card) => {
+        const visible = filter === 'all' || card.dataset.skill === filter;
+        card.classList.toggle('is-hidden', !visible);
+      });
+    });
+  });
+
+  const projectFilters = document.querySelectorAll('[data-project-filter]');
+  const projectCards = document.querySelectorAll('.project-card:not(.project-card-duplicate)');
+  const projectTrack = document.getElementById('projectTrack');
+  projectFilters.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const filter = tab.dataset.projectFilter;
+      projectFilters.forEach((item) => item.classList.toggle('is-active', item === tab));
+      projectCards.forEach((card) => {
+        const visible = filter === 'all' || card.dataset.projectCategory === filter;
+        card.classList.toggle('is-hidden', !visible);
+      });
+      projectTrack?.classList.toggle('is-filtered', filter !== 'all');
+    });
+  });
+
   const revealItems = document.querySelectorAll('.reveal');
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
