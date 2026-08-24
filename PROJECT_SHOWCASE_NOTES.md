@@ -53,3 +53,7 @@ The rendered Skills section now matches the supplied reference direction more cl
 ## Interaction verification
 
 The Skills and Projects anchors resolve correctly from the fixed header. The Skills section exposes four filter tabs: All skills, AI & language, Systems & scale, and Product & UX. The Projects section exposes four filter tabs: All Projects, Systems Engineering, Artificial Intelligence, and Web Applications. The project rail contains authentic tiny UI-preview windows and is configured to drift slowly, pausing on hover and stopping when a filtered category is selected.
+
+## Delivery and rail update verification
+
+The rendered site now shows 48h only beside the Voice AI / Receptionist metric, while the website and automation timings are shown as 5–7d, 10–15d, and 2–4w. Services now include AI Voice Agent and AI Receptionist cards, each with a focused 48h launch window. The Projects section exposes the instruction "Swipe, or use the arrows to move faster" with previous and next controls.

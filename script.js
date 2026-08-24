@@ -55,6 +55,15 @@
   const projectFilters = document.querySelectorAll('[data-project-filter]');
   const projectCards = document.querySelectorAll('.project-card:not(.project-card-duplicate)');
   const projectTrack = document.getElementById('projectTrack');
+  const projectViewport = document.querySelector('.project-viewport');
+  const projectPrev = document.getElementById('projectPrev');
+  const projectNext = document.getElementById('projectNext');
+  const moveProjects = (direction) => {
+    if (!projectViewport) return;
+    projectViewport.scrollBy({ left: direction * Math.min(projectViewport.clientWidth * 0.82, 380), behavior: 'smooth' });
+  };
+  projectPrev?.addEventListener('click', () => moveProjects(-1));
+  projectNext?.addEventListener('click', () => moveProjects(1));
   projectFilters.forEach((tab) => {
     tab.addEventListener('click', () => {
       const filter = tab.dataset.projectFilter;
@@ -64,6 +73,7 @@
         card.classList.toggle('is-hidden', !visible);
       });
       projectTrack?.classList.toggle('is-filtered', filter !== 'all');
+      projectViewport?.scrollTo({ left: 0, behavior: 'smooth' });
     });
   });
 
