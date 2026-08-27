@@ -57,3 +57,13 @@ The Skills and Projects anchors resolve correctly from the fixed header. The Ski
 ## Delivery and rail update verification
 
 The rendered site now shows 48h only beside the Voice AI / Receptionist metric, while the website and automation timings are shown as 5–7d, 10–15d, and 2–4w. Services now include AI Voice Agent and AI Receptionist cards, each with a focused 48h launch window. The Projects section exposes the instruction "Swipe, or use the arrows to move faster" with previous and next controls.
+
+## Commerce Platform addition
+
+Added Commerce Platform from https://github.com/NourTi/commerce-platform-public as project 06. Its authentic `docs/images/platform-overview.png` visual is stored locally as `project-media/commerce-platform-overview.png`. The card presents the platform as a multi-tenant storefront and merchant workspace for configuring, previewing, and publishing online stores, with ecommerce and multi-tenant tags.
+
+Every project card now has a visible SYNOPSIS label before its brief explanation so visitors understand the project's purpose and value at a glance.
+
+## Commerce Platform render verification
+
+The local portfolio now renders Commerce Platform as project 06 with its authentic light editorial commerce overview image inside the dark browser-window card. The card includes the category, synopsis, ecommerce and multi-tenant tags, and a direct repository link. All six primary project cards now carry concise explanatory synopsis text, with the visible SYNOPSIS label supplied by CSS.
